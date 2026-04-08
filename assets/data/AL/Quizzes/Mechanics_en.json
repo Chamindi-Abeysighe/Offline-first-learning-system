@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "question": "A ball is thrown vertically upwards with a velocity of 20 m/s. What is the maximum height reached? (Take g = 10 m/s²)",
+      "options": ["10m", "20m", "40m", "5m"],
+      "answer": "20m"
+    },
+    {
+      "question": "Which of the following remains constant in a projectile motion (ignoring air resistance)?",
+      "options": ["Vertical velocity", "Horizontal velocity", "Kinetic energy", "Momentum"],
+      "answer": "Horizontal velocity"
+    },
+    {
+      "question": "Newton's second law is best represented by which relationship?",
+      "options": ["F = m/a", "F = ma", "F = m + a", "F = m²a"],
+      "answer": "F = ma"
+    }
+  ]
+}

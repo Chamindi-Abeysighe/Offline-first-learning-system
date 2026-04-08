@@ -1,0 +1,17 @@
+{
+  "title_en": "Algebra & Equations",
+  "questions": [
+    {
+      "question_en": "Find the value of x if 2x + 5 = 13.",
+      "options_en": ["3", "4", "9", "6"],
+      "answer": 1,
+      "explanation_en": "2x = 13 - 5 -> 2x = 8 -> x = 4."
+    },
+    {
+      "question_en": "Factorize: x² - 9",
+      "options_en": ["(x-3)(x-3)", "(x+9)(x-9)", "(x+3)(x-3)", "(x+1)(x-9)"],
+      "answer": 2,
+      "explanation_en": "Using difference of squares: a² - b² = (a+b)(a-b)."
+    }
+  ]
+}

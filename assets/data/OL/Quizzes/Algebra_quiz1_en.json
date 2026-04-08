@@ -1,0 +1,74 @@
+{
+  "questions": [
+    {
+      "question": "In a circle, the angle at the center is ____ the angle at the circumference subtended by the same arc.",
+      "options": ["Equal to", "Half of", "Double", "Triple"],
+      "answer": "Double",
+      "hint": "Think about the relationship between the central angle and the inscribed angle.",
+      "explanation": "The angle subtended by an arc at the center of a circle is twice the angle subtended by it at any point on the remaining part of the circle."
+    },
+    {
+      "question": "Which of the following is a factor of x² - 9?",
+      "options": ["(x - 9)", "(x + 9)", "(x - 3)", "(x + 1)"],
+      "answer": "(x - 3)",
+      "hint": "Use the formula for the difference of two squares: a² - b² = (a - b)(a + b).",
+      "explanation": "This is a difference of two squares: x² - 3² = (x - 3)(x + 3)."
+    },
+    {
+      "question": "If the probability of an event happening is 0.3, what is the probability of it NOT happening?",
+      "options": ["0.3", "0.5", "0.7", "1.3"],
+      "answer": "0.7",
+      "hint": "Total probability always adds up to 1.",
+      "explanation": "The sum of the probability of an event and its complement is always 1 (1 - 0.3 = 0.7)."
+    },
+    {
+      "question": "The gradient of the line y = 3x + 5 is?",
+      "options": ["5", "3", "-3", "3/5"],
+      "answer": "3",
+      "hint": "Look at the coefficient of x in the equation y = mx + c.",
+      "explanation": "In the standard form y = mx + c, 'm' represents the gradient. Here, m = 3."
+    },
+    {
+      "question": "The angle in a semi-circle is always?",
+      "options": ["45°", "90°", "180°", "60°"],
+      "answer": "90°",
+      "hint": "What is half of the central angle (180°) of a straight line?",
+      "explanation": "The angle subtended by a diameter at the circumference is a right angle (90°)."
+    },
+    {
+      "question": "What is the sum of the interior angles of a pentagon?",
+      "options": ["360°", "540°", "720°", "180°"],
+      "answer": "540°",
+      "hint": "Apply the formula (n-2) × 180, where n is the number of sides.",
+      "explanation": "Using the formula (n-2) × 180°, for a pentagon (5-2) × 180° = 3 × 180° = 540°."
+    },
+    {
+      "question": "What is the value of 5⁰?",
+      "options": ["0", "5", "1", "10"],
+      "answer": "1",
+      "hint": "Any non-zero number raised to the power of zero follows a specific rule.",
+      "explanation": "According to the laws of indices, any non-zero number raised to the power of 0 is always 1."
+    },
+    {
+      "question": "If 2x + 4 = 10, what is the value of x?",
+      "options": ["2", "3", "6", "7"],
+      "answer": "3",
+      "hint": "Subtract 4 from both sides, then divide by 2.",
+      "explanation": "2x = 10 - 4 => 2x = 6 => x = 3."
+    },
+    {
+      "question": "The volume of a cube with side length 3cm is?",
+      "options": ["9cm³", "12cm³", "27cm³", "18cm³"],
+      "answer": "27cm³",
+      "hint": "Volume of a cube = side × side × side.",
+      "explanation": "3 × 3 × 3 = 27."
+    },
+    {
+      "question": "In a right-angled triangle, if sides are 3 and 4, the hypotenuse is?",
+      "options": ["5", "6", "7", "25"],
+      "answer": "5",
+      "hint": "Use Pythagoras' theorem: a² + b² = c².",
+      "explanation": "3² + 4² = 9 + 16 = 25. The square root of 25 is 5."
+    }
+  ]
+}

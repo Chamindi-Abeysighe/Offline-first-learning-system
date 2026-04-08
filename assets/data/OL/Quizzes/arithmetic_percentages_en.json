@@ -1,0 +1,17 @@
+{
+  "title_en": "Arithmetic & Percentages",
+  "questions": [
+    {
+      "question_en": "If a shop offers a 15% discount on a bag worth Rs. 2000, what is the discount amount?",
+      "options_en": ["Rs. 150", "Rs. 300", "Rs. 450", "Rs. 1500"],
+      "answer": 1,
+      "explanation_en": "Discount = (15/100) * 2000 = Rs. 300."
+    },
+    {
+      "question_en": "A person pays Rs. 120 as VAT for an item. If the VAT rate is 12%, what is the value of the item before VAT?",
+      "options_en": ["Rs. 1000", "Rs. 1200", "Rs. 1440", "Rs. 800"],
+      "answer": 0,
+      "explanation_en": "Value = (120 / 12) * 100 = Rs. 1000."
+    }
+  ]
+}

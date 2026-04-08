@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436931575669",
+    "project_id": "offline-first-app-b7a56",
+    "storage_bucket": "offline-first-app-b7a56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436931575669:android:d5be277fe79f1c2baadd3c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI6OHk9dWkbP6OcsOGq5X91TqZklvHtbs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Which of the following is a physical change?",
+    "options": ["Burning of wood", "Rusting of iron", "Melting of ice", "Souring of milk"],
+    "correctIndex": 2,
+    "explanation": "Melting of ice is a physical change because no new substance is formed and it is reversible."
+  },
+  {
+    "question": "What is the SI unit of Force?",
+    "options": ["Joule", "Newton", "Watt", "Pascal"],
+    "correctIndex": 1,
+    "explanation": "The Newton (N) is the SI unit of force, named after Isaac Newton."
+  },
+  {
+    "question": "Which organelle is known as the 'Powerhouse' of the cell?",
+    "options": ["Nucleus", "Ribosome", "Mitochondrion", "Golgi body"],
+    "correctIndex": 2,
+    "explanation": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy."
+  },
+  {
+    "question": "What is the approximate percentage of Oxygen in the atmosphere?",
+    "options": ["78%", "21%", "0.03%", "1%"],
+    "correctIndex": 1,
+    "explanation": "The atmosphere is approximately 78% Nitrogen and 21% Oxygen."
+  },
+  {
+    "question": "Which of the following is an example of a simple fruit?",
+    "options": ["Mango", "Pineapple", "Strawberry", "Jackfruit"],
+    "correctIndex": 0,
+    "explanation": "Mango is a simple fruit because it develops from a single ovary of a single flower."
+  }
+]

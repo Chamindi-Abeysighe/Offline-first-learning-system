@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "question": "Which layer of the OSI model is responsible for IP addressing and routing?",
+      "options": ["Data Link Layer", "Transport Layer", "Network Layer", "Physical Layer"],
+      "answer": "Network Layer"
+    },
+    {
+      "question": "What is the primary function of a DNS server?",
+      "options": ["Assigning IP addresses", "Translating domain names to IP addresses", "Filtering web traffic", "Encrypting data packets"],
+      "answer": "Translating domain names to IP addresses"
+    },
+    {
+      "question": "Which protocol is used for securely transferring files over a network?",
+      "options": ["HTTP", "FTP", "SFTP", "SMTP"],
+      "answer": "SFTP"
+    }
+  ]
+}

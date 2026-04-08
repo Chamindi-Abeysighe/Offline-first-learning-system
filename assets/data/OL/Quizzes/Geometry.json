@@ -1,0 +1,10 @@
+{
+  "questions": [
+    {
+      "question": "What is the median of the data set: 2, 5, 8, 10, 12?",
+      "options": ["5", "8", "7", "10"],
+      "answer": 1,
+      "explanation": "The middle value of an ordered data set is the median. Here it is 8."
+    }
+  ]
+}

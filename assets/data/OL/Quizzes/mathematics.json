@@ -1,0 +1,80 @@
+{
+  "Arithmetic_Percentages": {
+    "title_en": "Arithmetic & Percentages",
+    "title_si": "අංක ගණිතය සහ ප්‍රතිශත",
+    "questions": [
+      {
+        "question_en": "If a shop offers a 15% discount on a bag worth Rs. 2000, what is the discount amount?",
+        "question_si": "රු. 2000 ක් වටිනා බෑගයකට වෙළඳසැලක් 15% ක වට්ටමක් ලබා දෙන්නේ නම්, වට්ටම් මුදල කීයද?",
+        "options_en": ["Rs. 150", "Rs. 300", "Rs. 450", "Rs. 1500"],
+        "options_si": ["රු. 150", "රු. 300", "රු. 450", "රු. 1500"],
+        "answer": 1,
+        "explanation_en": "Discount = (15/100) * 2000 = Rs. 300.",
+        "explanation_si": "වට්ටමය = (15/100) * 2000 = රු. 300."
+      },
+      {
+        "question_en": "A person pays Rs. 120 as VAT for an item. If the VAT rate is 12%, what is the value of the item before VAT?",
+        "question_si": "පුද්ගලයෙකු භාණ්ඩයක් සඳහා වැට් (VAT) බදු ලෙස රු. 120 ක් ගෙවයි. වැට් බදු අනුපාතය 12% නම්, බදු රහිත භාණ්ඩයේ වටිනාකම කීයද?",
+        "options_en": ["Rs. 1000", "Rs. 1200", "Rs. 1440", "Rs. 800"],
+        "options_si": ["රු. 1000", "රු. 1200", "රු. 1440", "රු. 800"],
+        "answer": 0,
+        "explanation_en": "Value = (120 / 12) * 100 = Rs. 1000.",
+        "explanation_si": "වටිනාකම = (120 / 12) * 100 = රු. 1000."
+      }
+    ]
+  },
+  "Algebra_Equations": {
+    "title_en": "Algebra & Equations",
+    "title_si": "වීජ ගණිතය සහ සමීකරණ",
+    "questions": [
+      {
+        "question_en": "Find the value of x if 2x + 5 = 13.",
+        "question_si": "2x + 5 = 13 නම්, x හි අගය සොයන්න.",
+        "options_en": ["3", "4", "9", "6"],
+        "options_si": ["3", "4", "9", "6"],
+        "answer": 1,
+        "explanation_en": "2x = 13 - 5 -> 2x = 8 -> x = 4.",
+        "explanation_si": "2x = 13 - 5 -> 2x = 8 -> x = 4."
+      },
+      {
+        "question_en": "Factorize: x² - 9",
+        "question_si": "සාධක වලට වෙන් කරන්න: x² - 9",
+        "options_en": ["(x-3)(x-3)", "(x+9)(x-9)", "(x+3)(x-3)", "(x+1)(x-9)"],
+        "options_si": ["(x-3)(x-3)", "(x+9)(x-9)", "(x+3)(x-3)", "(x+1)(x-9)"],
+        "answer": 2,
+        "explanation_en": "Using the difference of two squares formula: a² - b² = (a+b)(a-b).",
+        "explanation_si": "වර්ග දෙකක අන්තරය සූත්‍රය භාවිතයෙන්: a² - b² = (a+b)(a-b)."
+      }
+    ]
+  },
+  "Geometry_Circles": {
+    "title_en": "Geometry (Circles)",
+    "title_si": "ජ්‍යාමිතිය (වෘත්ත)",
+    "questions": [
+      {
+        "question_en": "The angle in a semi-circle is always?",
+        "question_si": "අර්ධ වෘත්තයක කෝණය සැමවිටම?",
+        "options_en": ["45°", "90°", "180°", "60°"],
+        "options_si": ["45°", "90°", "180°", "60°"],
+        "answer": 1,
+        "explanation_en": "The angle subtended by a diameter at the circumference is a right angle (90°).",
+        "explanation_si": "විෂ්කම්භයකින් පරිධිය මත ආපාතනය වන කෝණය සෘජුකෝණයක් (90°) වේ."
+      }
+    ]
+  },
+  "Statistics_and_Probability": {
+    "title_en": "Statistics & Probability",
+    "title_si": "සංඛ්‍යානය සහ සම්භාවිතාව",
+    "questions": [
+      {
+        "question_en": "What is the median of the data set: 2, 5, 8, 10, 12?",
+        "question_si": "2, 5, 8, 10, 12 යන දත්ත සමූහයේ මධ්‍යස්ථය කීයද?",
+        "options_en": ["5", "8", "7", "10"],
+        "options_si": ["5", "8", "7", "10"],
+        "answer": 1,
+        "explanation_en": "The middle value of an ordered data set is the median. Here it is 8.",
+        "explanation_si": "පිළිවෙලකට සකස් කළ දත්ත සමූහයක මැද අගය මධ්‍යස්ථයයි. මෙහි එය 8 වේ."
+      }
+    ]
+  }
+}
